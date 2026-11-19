@@ -943,16 +943,16 @@
         },
         {
             "name": "cu-boulder/boulder_base",
-            "version": "20261022",
+            "version": "20261119",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CuBoulder/tiamat-theme.git",
-                "reference": "cfca45e550c037024a2403c7d7b89a125ea8c268"
+                "reference": "62579ece48c9034532a973169db1261feafeb661"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CuBoulder/tiamat-theme/zipball/cfca45e550c037024a2403c7d7b89a125ea8c268",
-                "reference": "cfca45e550c037024a2403c7d7b89a125ea8c268",
+                "url": "https://api.github.com/repos/CuBoulder/tiamat-theme/zipball/62579ece48c9034532a973169db1261feafeb661",
+                "reference": "62579ece48c9034532a973169db1261feafeb661",
                 "shasum": ""
             },
             "type": "drupal-custom-theme",
@@ -963,9 +963,9 @@
             "description": "University of Colorado Boulder base theme",
             "support": {
                 "issues": "https://github.com/CuBoulder/tiamat-theme/issues",
-                "source": "https://github.com/CuBoulder/tiamat-theme/tree/20261022"
+                "source": "https://github.com/CuBoulder/tiamat-theme/tree/20261119"
             },
-            "time": "2026-10-22T17:43:53+00:00"
+            "time": "2026-11-19T17:52:06+00:00"
         },
         {
             "name": "cu-boulder/boulder_profile",
@@ -2705,6 +2705,10 @@
             ],
             "description": "Filter content pasted into CKEditor 5",
             "homepage": "https://www.drupal.org/project/ckeditor5_paste_filter",
+            "keywords": [
+                "Actively maintained",
+                "Content editing experience"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/ckeditor5_paste_filter"
             }
@@ -3653,20 +3657,20 @@
         },
         {
             "name": "drupal/embed",
-            "version": "1.11.0",
+            "version": "1.12.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/embed.git",
-                "reference": "8.x-1.11"
+                "reference": "8.x-1.12"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/embed-8.x-1.11.zip",
-                "reference": "8.x-1.11",
-                "shasum": "e0a6dc8d19fd52301574f9fca2e5880707ef3a70"
+                "url": "https://ftp.drupal.org/files/projects/embed-8.x-1.12.zip",
+                "reference": "8.x-1.12",
+                "shasum": "f4853bba99a399f1c914eb5bc9075c675caf5e33"
             },
             "require": {
-                "drupal/core": "^10.2 || ^11"
+                "drupal/core": "^11.3 || ^12"
             },
             "require-dev": {
                 "drupal/ckeditor": "^1.0"
@@ -3674,8 +3678,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-1.11",
-                    "datestamp": "1795024790",
+                    "version": "8.x-1.12",
+                    "datestamp": "1795029438",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -3794,6 +3798,10 @@
             ],
             "description": "Allows any entity to be embedded within a text area using a WYSIWYG editor.",
             "homepage": "https://www.drupal.org/project/entity_embed",
+            "keywords": [
+                "Actively maintained",
+                "Content editing experience"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/entity_embed"
             }
@@ -5889,6 +5897,10 @@
             ],
             "description": "Integration of Drupal with the Redis key-value store.",
             "homepage": "https://www.drupal.org/project/redis",
+            "keywords": [
+                "Actively maintained",
+                "Integrations"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/redis"
             }
@@ -6091,6 +6103,10 @@
             ],
             "description": "Automatically publish and unpublish content at specified dates and times.",
             "homepage": "https://drupal.org/project/scheduler",
+            "keywords": [
+                "Actively maintained",
+                "Administration tools"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/scheduler",
                 "issues": "https://www.drupal.org/project/issues/scheduler"
@@ -8862,7 +8878,7 @@
             "dist": {
                 "type": "path",
                 "url": "upstream-configuration/locked",
-                "reference": "ff8c2042db30ebd1bdbb26edd4f1e4f52c1eb32f"
+                "reference": "a4a4af8436a718e5e14b6fc72be3f9b8e2dbd54e"
             },
             "require": {
                 "asm89/stack-cors": "v2.4.0",
@@ -8870,7 +8886,7 @@
                 "caxy/php-htmldiff": "v0.1.17",
                 "composer/installers": "v2.3.0",
                 "composer/semver": "3.4.4",
-                "cu-boulder/boulder_base": "20261022",
+                "cu-boulder/boulder_base": "20261119",
                 "cu-boulder/boulder_profile": "20261104a",
                 "cu-boulder/ckeditor5_bootstrap_accordion": "dev-main",
                 "cu-boulder/ckeditor5_icons": "dev-main",
@@ -8920,7 +8936,7 @@
                 "drupal/devel": "5.5.0",
                 "drupal/diff": "2.1.1",
                 "drupal/dropzonejs": "2.11.0",
-                "drupal/embed": "1.11.0",
+                "drupal/embed": "1.12.0",
                 "drupal/entity_embed": "1.7.0",
                 "drupal/entity_reference_revisions": "1.15.0",
                 "drupal/entity_usage": "2.3.0",
