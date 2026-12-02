@@ -943,16 +943,16 @@
         },
         {
             "name": "cu-boulder/boulder_base",
-            "version": "20261119",
+            "version": "20261202",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CuBoulder/tiamat-theme.git",
-                "reference": "62579ece48c9034532a973169db1261feafeb661"
+                "reference": "7bc76cf1bfd4f33780be6d9f1f08615ddb480a31"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CuBoulder/tiamat-theme/zipball/62579ece48c9034532a973169db1261feafeb661",
-                "reference": "62579ece48c9034532a973169db1261feafeb661",
+                "url": "https://api.github.com/repos/CuBoulder/tiamat-theme/zipball/7bc76cf1bfd4f33780be6d9f1f08615ddb480a31",
+                "reference": "7bc76cf1bfd4f33780be6d9f1f08615ddb480a31",
                 "shasum": ""
             },
             "type": "drupal-custom-theme",
@@ -963,9 +963,9 @@
             "description": "University of Colorado Boulder base theme",
             "support": {
                 "issues": "https://github.com/CuBoulder/tiamat-theme/issues",
-                "source": "https://github.com/CuBoulder/tiamat-theme/tree/20261119"
+                "source": "https://github.com/CuBoulder/tiamat-theme/tree/20261202"
             },
-            "time": "2026-11-19T17:52:06+00:00"
+            "time": "2026-12-02T19:27:39+00:00"
         },
         {
             "name": "cu-boulder/boulder_profile",
@@ -8907,7 +8907,7 @@
             "dist": {
                 "type": "path",
                 "url": "upstream-configuration/locked",
-                "reference": "b81dca3f1fc7d9cd534b95514f00d7f9d0abe0eb"
+                "reference": "cde847aaefb939076f8caad04749300a1b92019c"
             },
             "require": {
                 "asm89/stack-cors": "v2.4.0",
@@ -8915,7 +8915,7 @@
                 "caxy/php-htmldiff": "v0.1.17",
                 "composer/installers": "v2.3.0",
                 "composer/semver": "3.4.4",
-                "cu-boulder/boulder_base": "20261119",
+                "cu-boulder/boulder_base": "20261202",
                 "cu-boulder/boulder_profile": "20261104a",
                 "cu-boulder/ckeditor5_bootstrap_accordion": "dev-main",
                 "cu-boulder/ckeditor5_icons": "dev-main",

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "435b8e127d2bc88ed8fe7b69450a9ba7",
+    "content-hash": "af5340786b11a511c0764098c76f92f0",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -363,16 +363,16 @@
         },
         {
             "name": "cu-boulder/boulder_base",
-            "version": "20261119",
+            "version": "20261202",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CuBoulder/tiamat-theme.git",
-                "reference": "62579ece48c9034532a973169db1261feafeb661"
+                "reference": "7bc76cf1bfd4f33780be6d9f1f08615ddb480a31"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CuBoulder/tiamat-theme/zipball/62579ece48c9034532a973169db1261feafeb661",
-                "reference": "62579ece48c9034532a973169db1261feafeb661",
+                "url": "https://api.github.com/repos/CuBoulder/tiamat-theme/zipball/7bc76cf1bfd4f33780be6d9f1f08615ddb480a31",
+                "reference": "7bc76cf1bfd4f33780be6d9f1f08615ddb480a31",
                 "shasum": ""
             },
             "type": "drupal-custom-theme",
@@ -383,9 +383,9 @@
             "description": "University of Colorado Boulder base theme",
             "support": {
                 "issues": "https://github.com/CuBoulder/tiamat-theme/issues",
-                "source": "https://github.com/CuBoulder/tiamat-theme/tree/20261119"
+                "source": "https://github.com/CuBoulder/tiamat-theme/tree/20261202"
             },
-            "time": "2026-11-19T17:52:06+00:00"
+            "time": "2026-12-02T19:27:39+00:00"
         },
         {
             "name": "cu-boulder/boulder_profile",
