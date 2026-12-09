@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "af5340786b11a511c0764098c76f92f0",
+    "content-hash": "63018d8e89929b03caca0c393a4f3bab",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -363,16 +363,16 @@
         },
         {
             "name": "cu-boulder/boulder_base",
-            "version": "20261202",
+            "version": "20261209",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CuBoulder/tiamat-theme.git",
-                "reference": "7bc76cf1bfd4f33780be6d9f1f08615ddb480a31"
+                "reference": "9c0d39ab9c570caf75e43a4e169c32f9e9362a09"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CuBoulder/tiamat-theme/zipball/7bc76cf1bfd4f33780be6d9f1f08615ddb480a31",
-                "reference": "7bc76cf1bfd4f33780be6d9f1f08615ddb480a31",
+                "url": "https://api.github.com/repos/CuBoulder/tiamat-theme/zipball/9c0d39ab9c570caf75e43a4e169c32f9e9362a09",
+                "reference": "9c0d39ab9c570caf75e43a4e169c32f9e9362a09",
                 "shasum": ""
             },
             "type": "drupal-custom-theme",
@@ -383,9 +383,9 @@
             "description": "University of Colorado Boulder base theme",
             "support": {
                 "issues": "https://github.com/CuBoulder/tiamat-theme/issues",
-                "source": "https://github.com/CuBoulder/tiamat-theme/tree/20261202"
+                "source": "https://github.com/CuBoulder/tiamat-theme/tree/20261209"
             },
-            "time": "2026-12-02T19:27:39+00:00"
+            "time": "2026-12-09T17:39:39+00:00"
         },
         {
             "name": "cu-boulder/boulder_profile",
@@ -5833,17 +5833,17 @@
         },
         {
             "name": "drupal/webform",
-            "version": "6.3.1",
+            "version": "6.3.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/webform.git",
-                "reference": "6.3.1"
+                "reference": "6.3.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/webform-6.3.1.zip",
-                "reference": "6.3.1",
-                "shasum": "f737cb4e614df7f54b9bb77fe40109e7abab789b"
+                "url": "https://ftp.drupal.org/files/projects/webform-6.3.2.zip",
+                "reference": "6.3.2",
+                "shasum": "0109781672699a81ac30ddc8ab2d500050e6fed5"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11.0"
@@ -5889,8 +5889,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "6.3.1",
-                    "datestamp": "1790179518",
+                    "version": "6.3.2",
+                    "datestamp": "1796837556",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
