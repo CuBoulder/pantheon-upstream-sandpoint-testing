@@ -70,7 +70,7 @@
         "drupal/entity_usage": "^2.0",
         "drupal/externalauth": "^2.0",
         "drupal/features": "^3.14",
-        "drupal/field_group": "^4.0",
+        "drupal/field_group": "4.0.0",
         "drupal/focal_point": "^2.0",
         "drupal/google_cse": "^5.0",
         "drupal/google_tag": "^2.0",
